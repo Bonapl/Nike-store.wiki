@@ -1,1 +1,1 @@
-Welcome to the Nike-store wiki!
+Nike-store wiki
